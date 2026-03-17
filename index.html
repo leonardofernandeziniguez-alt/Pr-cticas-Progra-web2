@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GameZone - Inicio</title>
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body onload="iniciarPagina()">
+    <header>
+        <img src="pepsiman.jpg" alt="Portada de videojuegos" class="logo">
+        <h1 name="tituloPrincipal" onclick="identificaSobreQuienHicisteClick(this)">
+            Gamezone
+        </h1>
+        <nav>
+            <a href="index.html">Inicio</a>
+            <a href="nosotros.html">Nosotros</a>
+            <a href="contacto.html">Contacto</a>
+        </nav>
+    </header>
+    <main>
+        <section>
+            <h2 id="subtitulo">Bienvenido a esta pagina de videojuegos</h2>
+            <p>
+                En GameZone encontrarás noticias, recomendaciones y contenido sobre tus videojuegos favoritos.
+            </p>
+
+            <button onclick="cambiarTextoSubtitulo()">Cambiar subtítulo</button>
+
+            <button onclick="detenerIntervalo()">Detener alerta</button>
+        </section>
+
+        <section>
+            <h2>Videojuegos destacados</h2>
+            <p>
+                Hablamos de juegos de aventura, acción, deportes, carreras y multijugador.
+            </p>
+
+            <button onclick="mostrarOperacion()">Mostrar suma en consola</button>
+        </section>
+
+        <section id="contenedorDinamico">
+            <h2>Contenido dinámico</h2>
+            <button onclick="crearDOM()">Crear sección con JavaScript</button>
+        </section>
+    </main>
+
+    <footer>
+        <p> 2026 GameZone</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gamezone - Nosotros</title>
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+    <header>
+        <img src="mario.jpg" alt="Equipo gamer" class="logo">
+
+        <!-- Título clickable para probar función JS -->
+        <h1 name="tituloNosotros" onclick="identificaSobreQuienHicisteClick(this)">
+            GameZone
+        </h1>
+        <nav>
+            <a href="index.html">Inicio</a>
+            <a href="nosotros.html">Nosotros</a>
+            <a href="contacto.html">Contacto</a>
+        </nav>
+    </header>
+    <main>
+      
+        <section>
+            <h2 id="subtitulo">Sobre nosotros</h2>
+            <p>
+                Somos una página creada para compartir información y curiosidades sobre videojuegos.
+            </p>
+            <button onclick="cambiarColorTexto(this)">Cambiar color del botón</button>
+
+            <button onclick="cambiarTextoSubtitulo()">Cambiar texto del subtítulo</button>
+
+            <button onclick="detenerIntervalo()">Detener alerta</button>
+        </section>
+
+        <section>
+            <h2>Nuestra misión</h2>
+            <p>
+                Queremos informar y entretener a la comunidad gamer con contenido interesante y dinámico.
+            </p>
+
+            <button onclick="cambiarTamañoTexto()">Cambiar tamaño de títulos</button>
+        </section>
+    </main>
+
+    <footer>
+        <p>2026 GameZone</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

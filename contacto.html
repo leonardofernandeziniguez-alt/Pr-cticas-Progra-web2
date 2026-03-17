@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GameZone - Contacto</title>
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+    <header>
+        <img src="MasterChief.jpg" alt="Contacto gamer" class="logo">
+        <h1 name="tituloContacto" onclick="identificaSobreQuienHicisteClick(this)">
+            GameZone
+        </h1>
+        <nav>
+            <a href="index.html">Inicio</a>
+            <a href="nosotros.html">Nosotros</a>
+            <a href="contacto.html">Contacto</a>
+        </nav>
+    </header>
+    
+    <main>
+        <section>
+            <h2 id="subtitulo">Formulario de contacto</h2>
+
+            <form id="formularioContacto">
+                <label for="nombre">Nombre:</label>
+                <input type="text" id="nombre" name="campoNombre">
+
+                <label for="correo">Correo:</label>
+                <input type="email" id="correo" name="campoCorreo">
+
+                <label for="mensaje">Mensaje:</label>
+                <input type="text" id="mensaje" name="campoMensaje">
+
+                <button type="button" onclick="validarFormulario()">Enviar</button>
+                
+                <button type="button" onclick="cambiarFondoDeInputs()">Pintar inputs</button>
+
+                <button type="button" onclick="detenerIntervalo()">Detener alerta</button>
+            </form>
+
+            <p id="respuesta"></p>
+        </section>
+    </main>
+
+    <footer>
+        <p>2026 GameZone</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
